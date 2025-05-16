@@ -28,5 +28,10 @@ MANUAL DO USUÁRIO - ORÇAMENTO DE IMPRESSÃO 3D
         - A aba Histórico mostra os últimos 100 orçamentos cadastrados.
         - É possível filtrar por data.
 
+        6. Custos operacional
+        - No momento o custo está setado fixo em R$2,50 por hora
+        - Esse custo é de hora maquina + energia
+        - No futuro vou adicionar uma forma de editar esse custo
+
         Dúvidas ou sugestões:
         Whatsapp: +55 41 98440-9644
