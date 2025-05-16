@@ -1,4 +1,4 @@
-Welcome to the Calculadora3D wiki!
+Calculadora3D wiki!
 
 MANUAL DO USUÁRIO - ORÇAMENTO DE IMPRESSÃO 3D
 
